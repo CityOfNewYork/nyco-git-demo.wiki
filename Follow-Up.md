@@ -6,5 +6,5 @@ Learn more about Git;
 * Endless amount of free online resources; https://www.google.com/search?q=learn+git
 * View and share NYC Opportunity’s Github projects! https://github.com/orgs/CityOfNewYork/teams/nycopportunity/repositories
 * To see all the City of New York repositories; https://github.com/CityOfNewYork
-* Use Github Desktop to view and clone projects with ease. Works on both Windows and Mac without admin priviledges; https://desktop.github.com
+* Use Github Desktop to view and clone projects with ease. Works on both Windows and Mac without admin privileges; https://desktop.github.com
 * Email/Skype/Slack kpeng@nycopportunity.nyc.gov or dehirth@nycopportunity.nyc.gov with any Github questions.
