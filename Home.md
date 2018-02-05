@@ -1,3 +1,5 @@
+# Git-ting Github
+
 Github is web interface that takes the version control system, Git, to the cloud, allowing people to access and version files from anywhere. This means that team members can develop simultaneously without conflict. The product and design team are utilizing Github to develop, maintain, and share products. This facilitates reliable collaboration, transparency, and better delivery of our digital products internally and externally.
 
 # What is Git and Github.com?
