@@ -1,4 +1,0 @@
-Summary
-We had a great discussion about how Git and Github.com works and how it might work for different teams. Naturally, there are concerns about how people access the code, how privileges are provisioned, and protecting sensitive information.
-
-Because we host our repositories with the City of New York Github organization, we are able to control the privileges to our repository on a granular level.
