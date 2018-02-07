@@ -7,15 +7,15 @@ You will probably need to install Xcode if you haven't before. Get the team Appl
 sudo xcodebuild -license
 ```
 
-## Git
-
 You will need to install git initially. Go to your terminal and type `git`. It will prompt you to run through the installation process.
 
 # Windows
 
 You can install [Git for Windows](https://gitforwindows.org/) for a more easy install. It also comes with a BASH Terminal and GUI. Run through the installation process, then configure your proxy.
 
-You will then need to add a proxy to your global configuration;
+# Configure the proxy
+
+You will then need to add a proxy to your global configuration. Either open the Terminal for MacOS or the BASH that ships with Git for Windows and run the following command;
 
 ```
 git config --global http.proxy <proxy-here>
