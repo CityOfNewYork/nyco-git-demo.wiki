@@ -2,6 +2,7 @@
 * Create an account: https://github.com/join
 * Request to be added to the [nycopportinity](https://github.com/orgs/CityOfNewYork/teams/nycopportunity) team so you can explore the Team's repositories
 * Install [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) or [Github Desktop](https://desktop.github.com/)
+* To learn provision Git for you computer, follow our [guide for MacOS and Windows](/CityOfNewYork/nyco-git-demo/wiki/Provisioning-Github-for-your-computer).
 * Happy committing! 
 
 ## Git and Github resources:
