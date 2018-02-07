@@ -21,8 +21,8 @@ You will then need to add a proxy to your global configuration. Either open the 
 git config --global http.proxy <proxy-here>
 ```
 
-When you initially go to clone a repository, you will be asked for your username and password. Do not enter your password yet. A better practice would be to create a new developer key specific to your computer. Once you do that, enter your username and the newly generated key. The cloning process should continue after that.
-
 # Github for Desktop
 
 If you prefer a GUI over the command line, you can use the Git for Windows GUI or install [Github for Desktop](https://desktop.github.com) without root privileges.
+
+You may be prompted to your username and password when you initially clone a repository. Do not enter your password yet. A better practice would be to create a new developer key specific to your computer. Once you do that, enter your username and the newly generated key. The cloning process should continue after that.
