@@ -9,7 +9,7 @@ sudo xcodebuild -license
 
 ## Git
 
-You will need to install git initially. Go to your terminal and type `git`. It will prompt you to install git.
+You will need to install git initially. Go to your terminal and type `git`. It will prompt you to run through the installation process.
 
 # Windows
 
