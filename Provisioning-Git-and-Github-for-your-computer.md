@@ -1,4 +1,4 @@
-In order to start using Git and Github you'll need to install Git and configure the proxy for either MacOS or Windows.
+In order to start using Git and Github you'll need to install Git and configure the proxy for either MacOS or Windows (and of course, for Github you will need a Github account).
 
 # MacOS
 
@@ -25,4 +25,4 @@ git config --global http.proxy <proxy-here>
 
 If you prefer a GUI over the command line, you can use the Git for Windows GUI or install [Github for Desktop](https://desktop.github.com) without root privileges.
 
-You may be prompted to your username and password when you initially clone a repository. Do not enter your password yet. A better practice would be to create a new developer key specific to your computer. Once you do that, enter your username and the newly generated key. The cloning process should continue after that.
+You may be prompted to your username and password when you initially clone a repository. Do not enter your password yet. A better practice would be to create a new developer key specific to your computer in your Github Account Settings. Once you do that, enter your username and the newly generated key. The cloning process should continue after that.
