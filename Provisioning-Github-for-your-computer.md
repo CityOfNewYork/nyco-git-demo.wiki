@@ -2,15 +2,19 @@ In order to start using Git and Github you'll need to install Git and configure 
 
 # MacOS
 
-## Xcode
-Get the team Apple ID to install Xcode. Once installed, agree to the Xcode License by running the command below;
+You will probably need to install Xcode if you haven't before. Get the team Apple ID to install Xcode. Once installed, agree to the Xcode License by running the command below;
 ```
 sudo xcodebuild -license
 ```
 
-## Github
+## Git
 
 You will need to install git initially. Go to your terminal and type `git`. It will prompt you to install git.
+
+# Windows
+
+You can install [Git for Windows](https://gitforwindows.org/) for a more easy install. It also comes with a BASH Terminal and GUI. Run through the installation process, then configure your proxy.
+
 You will then need to add a proxy to your global configuration;
 
 ```
@@ -19,4 +23,6 @@ git config --global http.proxy <proxy-here>
 
 When you initially go to clone a repository, you will be asked for your username and password. Do not enter your password yet. A better practice would be to create a new developer key specific to your computer. Once you do that, enter your username and the newly generated key. The cloning process should continue after that.
 
-# Windows
+# Github for Desktop
+
+If you prefer a GUI over the command line, you can use the Git for Windows GUI or install [Github for Desktop](https://desktop.github.com) without root privileges.
