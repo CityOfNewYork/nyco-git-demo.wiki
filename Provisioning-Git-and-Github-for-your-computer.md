@@ -20,7 +20,7 @@ You will then need to add a proxy to your global configuration. To find the prox
 ```
 git config --global http.proxy http://host:port
 ```
-Replace `http://host:port` with your proxy.
+Replace `http://host:port` with the proxy.
 
 ## Github for Desktop
 
