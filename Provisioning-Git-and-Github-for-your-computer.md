@@ -18,8 +18,9 @@ You can install [Git for Windows](https://gitforwindows.org/) for a more easy in
 You will then need to add a proxy to your global configuration. To find the proxy, open `Internet Explorer > Settings > Internet Options > Connections > LAN Settings > Advanced`. Make sure to copy the host and port present in the first line. Either open the Terminal for MacOS or the BASH that ships with Git for Windows and run the following command;
 
 ```
-git config --global http.proxy <proxy-here>
+git config --global http.proxy http://host:port
 ```
+Replace `http://host:port` with your proxy.
 
 ## Github for Desktop
 
