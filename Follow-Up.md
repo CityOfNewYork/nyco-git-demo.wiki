@@ -7,6 +7,7 @@
 
 ## Git and Github resources:
 
+* Github for Beginners: https://resources.github.com/webcasts/GitHub-for-beginners/
 * Try Github online! https://try.github.io
 * Codecademy Course; https://www.codecademy.com/learn/learn-git
 * Endless amount of free online resources; https://www.google.com/search?q=learn+git
